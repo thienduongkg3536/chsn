@@ -13,4 +13,8 @@ gần biểu mẫu viết : cần xe gấp xin gọi . kềm 2 nút gọi và za
 #secton giới thiệu về doanh nghiệp, chia 4 sec viết về ưu điểm . tự hỏi và đáp vì sao chọn doanh nghiệp này ?
 #Secton quảng cáo các loại xe 4-7 chổ 
 Honda BRV, Honda City, tyota vios, huyndai accsen, toyota Inova, Vinfast VF6, Vf 5, Limo-G. mỗi loại xe là một hình xe và kèm nội dung quảng cáo xe và 3 nút gọi,zalo,đặt xe.
+# Bảng Giá
+#Chính Sách Bảo Mật
+#Chính Sách Thanh Toán
+#Liên Hệ
 còn lại chân trang AI tự sữ nhớ canh mức tina dụng vừa đủ ko đủ thì làm tới đâu triển khai tới đó trước khi hết tín .
